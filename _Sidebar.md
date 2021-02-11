@@ -1,7 +1,7 @@
 ## Geting started - English
 
 * [Home](https://github.com/Glom-c/RandomItem/wiki)
-* Basic
+* **Basic**
     * [Commands](https://github.com/Glom-c/RandomItem/wiki/Command--en)
     * [Configuration](https://github.com/Glom-c/RandomItem/wiki/Configuration--en)
     * [Random Sections](https://github.com/Glom-c/RandomItem/wiki/RandomSections--en)
@@ -9,13 +9,13 @@
       * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
 ## Geting started - Chinese
 
-* [Home](https://github.com/Glom-c/RandomItem/wiki)
-* Basic
-    * [Commands](https://github.com/Glom-c/RandomItem/wiki/Command--cn)
-    * [Configuration](https://github.com/Glom-c/RandomItem/wiki/Configuration--cn)
-    * [Random Sections](https://github.com/Glom-c/RandomItem/wiki/RandomSections--cn)
-      * [Declare Random Sections](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--cn)
-      * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
+* [主页](https://github.com/Glom-c/RandomItem/wiki)
+* **基础**
+    * [指令详解](https://github.com/Glom-c/RandomItem/wiki/Command--cn)
+    * [配置详解](https://github.com/Glom-c/RandomItem/wiki/Configuration--cn)
+    * [随机节点](https://github.com/Glom-c/RandomItem/wiki/RandomSections--cn)
+      * [声明随机节点](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--cn)
+      * [调用随机节点](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
 
 ## Communication / 交流
 
