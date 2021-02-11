@@ -7,8 +7,10 @@
     * [Random Sections](https://github.com/Glom-c/RandomItem/wiki/RandomSections--en)
       * [Declare Random Sections](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--en)
       * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
+* **Let's go deeper♂**
+    * [Point Data](https://github.com/Glom-c/RandomItem/wiki/Point-Data--en)
+    * [MythicMobs Drop](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--en)
 ## Geting started - Chinese
-
 * [主页](https://github.com/Glom-c/RandomItem/wiki)
 * **基础**
     * [指令详解](https://github.com/Glom-c/RandomItem/wiki/Command--cn)
@@ -16,7 +18,9 @@
     * [随机节点](https://github.com/Glom-c/RandomItem/wiki/RandomSections--cn)
       * [声明随机节点](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--cn)
       * [调用随机节点](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--cn)
-
+* **让我们深入一些♂**
+    * [指向数据](https://github.com/Glom-c/RandomItem/wiki/Point-Data--cn)
+    * [MythicMobs掉落物](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--cn)
 ## Communication / 交流
 
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
