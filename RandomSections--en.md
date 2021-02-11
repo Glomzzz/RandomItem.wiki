@@ -1,8 +1,8 @@
 # Tutorial
-## Default Random section(support PAPI)
+## Default Random section
 * **strings**
 * **number**
 * **compute**
-## Section type
-* **global random section**(the section which in config.yml)
+## Section scope
+* **global random section**(the section which in GlobalSections/)
 * **individual random section**(the section which in configuration of item)
