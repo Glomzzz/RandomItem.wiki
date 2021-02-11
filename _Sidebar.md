@@ -15,7 +15,7 @@
     * [配置详解](https://github.com/Glom-c/RandomItem/wiki/Configuration--cn)
     * [随机节点](https://github.com/Glom-c/RandomItem/wiki/RandomSections--cn)
       * [声明随机节点](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--cn)
-      * [调用随机节点](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
+      * [调用随机节点](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--cn)
 
 ## Communication / 交流
 
