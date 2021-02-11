@@ -1,22 +1,28 @@
-## Getting Started
+## Geting started - English
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Home](https://github.com/Glom-c/RandomItem/wiki)
+* Basic
+    * [Commands](https://github.com/Glom-c/RandomItem/wiki/Command--en)
+    * [Configuration](https://github.com/Glom-c/RandomItem/wiki/Configuration--en)
+    * [Random Sections](https://github.com/Glom-c/RandomItem/wiki/RandomSections--en)
+      * [Declare Random Sections](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--en)
+      * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
+## Geting started - Chinese
 
-## Migration Guide
+* [Home](https://github.com/Glom-c/RandomItem/wiki)
+* Basic
+    * [Commands](https://github.com/Glom-c/RandomItem/wiki/Command--cn)
+    * [Configuration](https://github.com/Glom-c/RandomItem/wiki/Configuration--cn)
+    * [Random Sections](https://github.com/Glom-c/RandomItem/wiki/RandomSections--cn)
+      * [Declare Random Sections](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--cn)
+      * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
+## Communication / 交流
 
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Submit an issue / 提问题](https://github.com/Glom-c/RandomItem/issues)
+* [Open a pull request / 请求](https://github.com/Glom-c/RandomItem/pulls)
 
-## Information
+## Information / 信息
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Releases (only src)](https://github.com/Glom-c/RandomItem/releases)
