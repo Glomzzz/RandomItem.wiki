@@ -1,1 +1,1 @@
-NShow is Stu B(p)id 
+NShow is a SB
