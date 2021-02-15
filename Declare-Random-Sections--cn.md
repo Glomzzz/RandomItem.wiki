@@ -99,6 +99,7 @@
 * **ID**: 强度
 * **type**: 数字(**number**)
 * **fixed**: 0
+* **decimal**: 0 (默认)
 * **start**: 1
 * **bound**: 20
 ### Example
@@ -113,6 +114,7 @@ Example:
 * **ID**: Example
 * **type**: 数字(**number**)
 * **fixed**: 0 (默认)
+* **decimal**: 0 (默认)
 * **start**:  10
 * **bound**:  20
 ### **解析**
