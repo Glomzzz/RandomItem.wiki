@@ -1,0 +1,122 @@
+# Declare Sections Simply
+## The declare simply format: 
+```
+{id}: '{id}-{type}:{value},{value},{value}'
+```
+## For example:
+```
+x: 'x-compute:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,2'
+```
+is same as
+```
+x:
+  type: compute
+  max: 100
+  fixed: 2
+  formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
+```
+Is it simple?
+## Now, let's look at the parameters of different section types!
+### strings
+* substrings : {substring-id};{weight};{values},...
+#### For example:
+```
+example: 'example-strings:Example1;10;Hello!,Example2;20;Hi!'
+```
+is same as
+```
+example:
+  type: strings
+  strings:
+    Example1:
+      weight: 10
+      values:
+        - 'Hello!'
+    Example1:
+      weight: 20
+      values:
+        - 'Hi!'
+```
+### number
+* start
+* bound
+* fixed
+* decimal
+#### For example:
+```
+strength: 'strength-number:1,20,0,0'
+```
+is same as
+```
+strength:
+  type: number
+  fixed: 0
+  decimal: 0
+  start: '1'
+  bound: '20'
+```
+### compute
+* formula
+* max
+* fixed
+#### For example:
+```
+x: 'x-compute:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,2'
+```
+is same as
+```
+x:
+  type: compute
+  max: 100
+  fixed: 2
+  formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
+```
+### javascript
+* script
+#### For example:
+```
+script: 'script-javascript:
+    var id = "<quality.id>";
+    switch(id){
+     case "Rough":
+     return 0;
+     case "Normal":
+     return 1;
+     case "Fine":
+     return 2;
+     case "Excellent":
+     return 3;
+     case "Epic":
+     return 4;
+     case "Legendary":
+     return 5;
+     default:
+     return 114514;
+     }'
+```
+is same as
+```
+script:
+  type: javascript
+  script: |
+    var id = "<quality.id>";
+    switch(id){
+     case "Rough":
+     return 0;
+     case "Normal":
+     return 1;
+     case "Fine":
+     return 2;
+     case "Excellent":
+     return 3;
+     case "Epic":
+     return 4;
+     case "Legendary":
+     return 5;
+     default:
+     return 114514;
+     }
+```
+
+***
+Now, did u got it?
