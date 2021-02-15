@@ -124,3 +124,34 @@ Its contents are as follows:
 * **formula**: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ### **Analysis**
 * Calling this **compute section** returns the result of the calculation of its formula (support PAPI)
+## JavaScript
+### For example:
+```
+script:
+  type: javascript
+  script: |
+    var id = "<quality.id>";
+    switch(id){
+     case "Rough":
+     return 0;
+     case "Normal":
+     return 1;
+     case "Fine":
+     return 2;
+     case "Excellent":
+     return 3;
+     case "Epic":
+     return 4;
+     case "Legendary":
+     return 5;
+     default:
+     return 114514;
+     }
+```
+As shown in the codes, this random section stated a **javascript section**
+Its contents are as follows:
+* **ID**: script
+* **type**: **javascript**
+* **script**: ·······
+### **Analysis**
+* Calling this **javascript section** returns the result of its code
