@@ -3,6 +3,7 @@
 * **strings**
 * **number**
 * **compute**
+* **JavaScript**
 ## Section scope
 * **global random section**(the section which in GlobalSections/)
 * **individual random section**(the section which in configuration of item)
