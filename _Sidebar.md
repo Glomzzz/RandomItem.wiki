@@ -8,6 +8,7 @@
       * [Declare Random Sections](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--en)
       * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
 * **Let's go deeper♂**
+    * [Declare Sections Simply](https://github.com/Glom-c/RandomItem/wiki/Declare-Sections-Simply--en)
     * [Point Data](https://github.com/Glom-c/RandomItem/wiki/Point-Data--en)
     * [MythicMobs Drop](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--en)
 ## Geting started - Chinese
@@ -19,6 +20,7 @@
       * [声明随机节点](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--cn)
       * [调用随机节点](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--cn)
 * **让我们深入一些♂**
+    * [简便声明](https://github.com/Glom-c/RandomItem/wiki/Declare-Sections-Simply--cn)
     * [指向数据](https://github.com/Glom-c/RandomItem/wiki/Point-Data--cn)
     * [MythicMobs掉落物](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--cn)
 ## Communication / 交流
