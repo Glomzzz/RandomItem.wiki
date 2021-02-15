@@ -3,6 +3,7 @@
 * **strings**
 * **number**
 * **compute**
+* **javascript**
 ## 节点作用域
 * **全局**(在GlobalSections/下声明的节点)
 * **个体**(在物品配置下声明的节点)
