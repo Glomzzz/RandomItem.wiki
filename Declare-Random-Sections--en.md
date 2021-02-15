@@ -89,6 +89,7 @@ Its contents are as follows:
 * **ID**: strength
 * **type**: **number**
 * **fixed**: 0
+* **decimal**: 0 (default)
 * **start**:  1
 * **bound**:  20
 ### Example
@@ -103,6 +104,7 @@ Its contents are as follows:
 * **ID**: Example
 * **type**: **number**
 * **fixed**: 0 (default)
+* **decimal**: 0 (default)
 * **start**: 10
 * **bound**: 20
 ### **Analysis**
