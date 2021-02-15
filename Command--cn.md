@@ -2,6 +2,7 @@
 
 * /randomitem get [物品ID] (指向数据)                                           - 获取一个物品.
 * /randomitem give [玩家名] [物品ID] (指向数据)                                  - 给某玩家一个物品.
+* /randomitem list (页数)                                                      - 列出随机物品列表.
 * /randomitem save [物品ID] [文件路径]                                          - 存储你手上的物品.
 * /randomitem drop [玩家ID] [物品ID] [世界名] [x] [y] [z]                       - 掉落物品.
 * /randomitem reload                                                          - 重载插件.
