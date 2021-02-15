@@ -94,7 +94,7 @@
   #随机数字的最大值
   bound: '20'
 ```
-如图, 这是一个 **数字节点**
+如代码, 这是一个 **数字节点**
 它的属性如下:
 * **ID**: 强度
 * **type**: 数字(**number**)
@@ -108,7 +108,7 @@ Example:
   start: '10'
   bound: '20'
 ```
-如图, 这是一个 **数字节点**
+如代码, 这是一个 **数字节点**
 它的属性如下:
 * **ID**: Example
 * **type**: 数字(**number**)
@@ -129,7 +129,7 @@ x:
   fixed: 2
   formula: '(1+(<品质.5>/2)) * <Example> * <强度> / 20'
 ```
-如图, 这是一个 **计算节点**
+如代码, 这是一个 **计算节点**
 它的属性如下:
 * **ID**: x
 * **type**: 计算(**compute**)
@@ -137,3 +137,34 @@ x:
 * **formula**: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ### **解析**
 * 调用**计算节点**会返回其**计算公式的计算结果**
+## JavaScript
+### 再来个~andy~Lizi:
+```
+script:
+  type: javascript
+  script: |
+    var id = "<品质.id>";
+    switch(id){
+     case "粗糙":
+     return 0;
+     case "普通":
+     return 1;
+     case "良好":
+     return 2;
+     case "优秀":
+     return 3;
+     case "史诗":
+     return 4;
+     case "传说":
+     return 5;
+     default:
+     return 114514;
+     }
+```
+如代码 这是一个**javascript 节点**
+它具有以下属性:
+* **ID**: script
+* **type**: **javascript**
+* **script**: ·······
+### **解析**
+* 调用此 **javascript 节点** 会返回执行它脚本后的结果
