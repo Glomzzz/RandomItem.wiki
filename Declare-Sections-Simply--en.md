@@ -3,23 +3,10 @@
 ```
 {id}: '{id}-{type}:{value},{value},{value}'
 ```
-## For example:
-```
-x: 'x-compute:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,2'
-```
-is same as
-```
-x:
-  type: compute
-  max: 100
-  fixed: 2
-  formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
-```
-Is it simple?
 ## Now, let's look at the parameters of different section types!
-### strings
+## strings
 * substrings : {substring-id};{weight};{values},...
-#### For example:
+### For example:
 ```
 example: 'example-strings:Example1;10;Hello!,Example2;20;Hi!'
 ```
@@ -37,12 +24,12 @@ example:
       values:
         - 'Hi!'
 ```
-### number
+## number
 * start
 * bound
 * fixed
 * decimal
-#### For example:
+### For example:
 ```
 strength: 'strength-number:1,20,0,0'
 ```
@@ -55,11 +42,11 @@ strength:
   start: '1'
   bound: '20'
 ```
-### compute
+## compute
 * formula
 * max
 * fixed
-#### For example:
+### For example:
 ```
 x: 'x-compute:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,2'
 ```
@@ -71,9 +58,9 @@ x:
   fixed: 2
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
-### javascript
+## javascript
 * script
-#### For example:
+### For example:
 ```
 script: 'script-javascript:
     var id = "<quality.id>";
