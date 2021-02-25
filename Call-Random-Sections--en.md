@@ -29,7 +29,8 @@ ExampleItem:
 * Item lore
 * Value of item NBT
 * Item enchant value
-* In the **formula of compute section**
+* In the **formula of calculation section**
+* In the **script of javascript section**
 
 Write <**string section** ID> where supported to call** all lines**
 
@@ -48,11 +49,12 @@ It can be called in the following places:
 * Value of item NBT
 * Item enchant value
 * string section's sub string section's value
-* In the **formula of compute section**
+* In the **formula of calculation section**
+* In the **script of javascript section**
 
 Write <**number section** ID> in where supported to call
 
-### 3. **compute section**:
+### 3. **calculation section**:
 It can be called in the following places:
 * It can be called in the following places:
 * Item display name
@@ -61,6 +63,6 @@ It can be called in the following places:
 * Value of item NBT
 * Item enchant value
 * string section's sub string section's value
-* In the formula of other compute section, note that this must be another compute section and must be declared after this compute section
+* In the **script of javascript section**
 
-Write <**compute section** ID> in where supported to call
+Write <**calculation section** ID> in where supported to call
