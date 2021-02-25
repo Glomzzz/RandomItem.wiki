@@ -87,8 +87,6 @@
 强度:
   #节点类型
   type: number
-  #约到几位小数 (没有此节点就默认为整数(0) 但还是会保留1位)
-  fixed: 0
   #随机数字的最小值
   start: '1'
   #随机数字的最大值
@@ -98,7 +96,10 @@
 它的属性如下:
 * **ID**: 强度
 * **type**: 数字(**number**)
-* **fixed**: 0
+* **fixed.integer.max**: -1 (默认)
+* **fixed.integer.min**: 0 (默认)
+* **fixed.demical.max**: 0 (默认)
+* **fixed.demical.min**: 0 (默认)
 * **decimal**: 0 (默认)
 * **start**: 1
 * **bound**: 20
@@ -113,18 +114,21 @@ Example:
 它的属性如下:
 * **ID**: Example
 * **type**: 数字(**number**)
-* **fixed**: 0 (默认)
+* **fixed.integer.max**: -1 (默认)
+* **fixed.integer.min**: 0 (默认)
+* **fixed.demical.max**: 0 (默认)
+* **fixed.demical.min**: 0 (默认)
 * **decimal**: 0 (默认)
 * **start**:  10
 * **bound**:  20
 ### **解析**
 * 调用数字节点会返回最小值-最大值之间(包括它们)的随机数
 * 最小值与最大值均支持调用其它节点 及 PAPI变量 
-## Compute
+## Calculation
 ### For example:
 ```
 x:
-  type: compute
+  type: calculation
   #最大值
   max: 100
   #约到几位小数 (没有此节点就默认为整数(0) 但还是会保留1位)
@@ -134,8 +138,11 @@ x:
 如代码, 这是一个 **计算节点**
 它的属性如下:
 * **ID**: x
-* **type**: 计算(**compute**)
-* **fixed**: 2
+* **type**: 计算(**calculation**)
+* **fixed.integer.max**: -1 (默认)
+* **fixed.integer.min**: 0 (默认)
+* **fixed.demical.max**: 0 (默认)
+* **fixed.demical.min**: 2
 * **formula**: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ### **解析**
 * 调用**计算节点**会返回其**计算公式的计算结果**
