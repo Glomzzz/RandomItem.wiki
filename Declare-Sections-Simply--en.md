@@ -3,9 +3,8 @@
 ```
 {id}: '{id}-{type}:{value},{value},{value}'
 ```
-_If you want to let some value be its default value, you could make it empty (don't enter value) (but the "," and "," is required!!!)
-Like this: x: 'x-calculation:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,,,,2''
-_
+_If you want to let some value be its default value, you could make it empty (don't enter value) (but the "," and "," is required!!!)_
+_Like this: x: 'x-calculation:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,,,,2''_
 ## Now, let's look at the parameters of different section types!
 ## strings
 * substrings : {substring-id};{weight};{values},...
