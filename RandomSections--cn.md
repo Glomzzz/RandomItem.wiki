@@ -2,7 +2,7 @@
 ## 默认的随机节点有三个
 * **strings**
 * **number**
-* **compute**
+* **calculation**
 * **javascript**
 ## 节点作用域
 * **全局**(在GlobalSections/下声明的节点)
