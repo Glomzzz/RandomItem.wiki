@@ -86,7 +86,10 @@ As shown in the codes, this is a **number section**
 Its contents are as follows:
 * **ID**: strength
 * **type**: **number**
-* **fixed**: 0
+* **fixed.integer.max**: -1 (default)
+* **fixed.integer.min**: 0 (default)
+* **fixed.demical.max**: 0 (default)
+* **fixed.demical.min**: 0 (default)
 * **decimal**: 0 (default)
 * **start**:  1
 * **bound**:  20
