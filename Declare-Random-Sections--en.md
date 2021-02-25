@@ -79,8 +79,6 @@ Its contents are as follows:
 ```
 strength:
   type: number
-  #About how many decimal places, '0' means integer.
-  fixed: 0
   start: '1'
   bound: '20'
 ```
@@ -103,26 +101,32 @@ As shown in the codes, this is a **number section**
 Its contents are as follows:
 * **ID**: Example
 * **type**: **number**
-* **fixed**: 0 (default)
+* **fixed.integer.max**: -1 (default)
+* **fixed.integer.min**: 0 (default)
+* **fixed.demical.max**: 0 (default)
+* **fixed.demical.min**: 0 (default)
 * **decimal**: 0 (default)
 * **start**: 10
 * **bound**: 20
 ### **Analysis**
 * Calling the **number section** returns a random number from the start number to the end number
-## Compute
+## Calculation
 ### For example:
 ```
 x:
-  type: compute
+  type: calculation
   max: 100
-  fixed: 2
+  fixed.demical.min: 2
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
 As shown in the codes, this random section stated a **compute section**
 Its contents are as follows:
 * **ID**: x
 * **type**: **compute**
-* **fixed**: 2
+* **fixed.integer.max**: -1 (default)
+* **fixed.integer.min**: 0 (default)
+* **fixed.demical.max**: 0 (default)
+* **fixed.demical.min**: 2
 * **formula**: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ### **Analysis**
 * Calling this **compute section** returns the result of the calculation of its formula (support PAPI)
