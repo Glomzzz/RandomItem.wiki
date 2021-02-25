@@ -6,7 +6,10 @@
 If you want to let some value be its default value, you could make it empty (don't enter value)
 (the "," and "," is required!!!)
 
-Like this: x: 'x-calculation:(1+(<quality.5>/2)) * \<Example\> * <strength> / 20,100,,,,2'
+Just like this:
+```
+x: 'x-calculation:(1+(<quality.5>/2)) * \<Example\> * <strength> / 20,100,,,,2'
+```
 ## Now, let's look at the parameters of different section types!
 ## strings
 * substrings : {substring-id};{weight};{values},...
