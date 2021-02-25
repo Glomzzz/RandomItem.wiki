@@ -1,5 +1,5 @@
 # Point Data
-Note: This article takes the command /randomitem get [item ID] (pointing data) as an example in the default configuration environment (/randomitem give [item ID] (pointing data) is the same way)
+Note: This article takes the command /randomitem get [item ID] (Point data) as an example in the default configuration environment (/randomitem give [item ID] (Point data) is the same way)
 ```
 quality:
   type: strings
@@ -60,8 +60,6 @@ quality:
         - '3'
 strength:
   type: number
-  #About how many decimal places, '0' means integer.
-  fixed: 0
   start: '1'
   bound: '20'
 Example:
@@ -71,7 +69,6 @@ Example:
 x:
   type: compute
   max: 100
-  fixed: 0
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
 ## Without **Point Data**
@@ -100,4 +97,4 @@ The **Point Data** [quality: Legend, strength: 20] can play the following roles:
 * The value that specifies the quality of a **string section** is its **substring section**
 * The value that specifies the strength of the **number section** is 20
 * There is no given value for the **number section** example, so a random value of 10-20 is attached to it
-* There is no given value to **compute section** x, so calculate its formula and assign value
+* There is no given value to **calculation section** x, so calculate its formula and assign value
