@@ -3,6 +3,9 @@
 ```
 {id}: '{id}-{type}:{value},{value},{value}'
 ```
+_If you want to let some value be its default value, you could make it empty (don't enter value) (but the "," and "," is required!!!)
+Like this: x: 'x-calculation:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,,,,2''
+_
 ## Now, let's look at the parameters of different section types!
 ## strings
 * substrings : {substring-id};{weight};{values},...
@@ -27,17 +30,19 @@ example:
 ## number
 * start
 * bound
-* fixed
+* fixed.integer.max
+* fixed.integer.min
+* fixed.demical.max
+* fixed.demical.min
 * decimal
 ### For example:
 ```
-strength: 'strength-number:1,20,0,0'
+strength: 'strength-number:1,20,0,,,,,0'
 ```
 is same as
 ```
 strength:
   type: number
-  fixed: 0
   decimal: 0
   start: '1'
   bound: '20'
@@ -45,17 +50,22 @@ strength:
 ## compute
 * formula
 * max
-* fixed
+* fixed.integer.max
+* fixed.integer.min
+* fixed.demical.max
+* fixed.demical.min
 ### For example:
 ```
-x: 'x-compute:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,2'
+x: 'x-calculation:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,,,,2'
 ```
 is same as
 ```
 x:
-  type: compute
+  type: calculation
   max: 100
-  fixed: 2
+  fixed
+    demical
+      min: 2
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
 ## javascript
