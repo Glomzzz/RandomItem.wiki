@@ -166,3 +166,5 @@ Its contents are as follows:
 * **script**: ·······
 ### **Analysis**
 * Calling this **javascript section** returns the result of its code
+(if there is "function" in the script, you must write a main function and run it by yourself)
+(if there is no "function" in the script, you can write the script directly without writing the main function or run it.)
