@@ -119,7 +119,9 @@ Its contents are as follows:
 x:
   type: calculation
   max: 100
-  fixed.demical.min: 2
+  fixed
+    demical
+      min: 2
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
 As shown in the codes, this random section stated a **compute section**
