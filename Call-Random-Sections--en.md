@@ -29,6 +29,8 @@ ExampleItem:
 * Item lore
 * Value of item NBT
 * Item enchant value
+* number section's start and bound
+* section's fixed value
 * In the **formula of calculation section**
 * In the **script of javascript section**
 
@@ -48,6 +50,8 @@ It can be called in the following places:
 * Item lore
 * Value of item NBT
 * Item enchant value
+* other number section's start and bound
+* section's fixed value
 * string section's sub string section's value
 * In the **formula of calculation section**
 * In the **script of javascript section**
@@ -62,7 +66,26 @@ It can be called in the following places:
 * Item lore
 * Value of item NBT
 * Item enchant value
+* number section's start and bound
+* section's fixed value
 * string section's sub string section's value
+* In the other **formula of calculation section**
 * In the **script of javascript section**
 
 Write <**calculation section** ID> in where supported to call
+
+### 4. **javascript section**:
+It can be called in the following places:
+* It can be called in the following places:
+* Item display name
+* Material
+* Item lore
+* Value of item NBT
+* Item enchant value
+* number section's start and bound
+* section's fixed value
+* string section's sub string section's value
+* In the **formula of calculation section**
+* In the other **script of javascript section**
+
+Write <**javascript section** ID> in where supported to call
