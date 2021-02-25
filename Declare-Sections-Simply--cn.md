@@ -3,6 +3,11 @@
 ```
 {id}: '{id}-{type}:{value},{value},{value}'
 ```
+如果你想让一个值为默认值 你可以让他为空 但是必须写它两边的","
+就像这样:
+```
+x: 'x-calculation:(1+(<quality.5>/2)) * \<Example\> * <strength> / 20,100,,,,2'
+```
 ## 现在,让我们看看不同节点类型的简便声明参数吧!
 ## strings
 * substrings : {substring-id};{weight};{values},...
@@ -28,18 +33,19 @@ example:
 ## number
 * start
 * bound
-* fixed
+* fixed.integer.max
+* fixed.integer.min
+* fixed.demical.max
+* fixed.demical.min
 * decimal
 ### 例子:
 ```
-强度: '强度-number:1,20,0,0'
+强度: '强度-number:1,20,,,,,'
 ```
 与
 ```
 强度:
   type: number
-  fixed: 0
-  decimal: 0
   start: '1'
   bound: '20'
 ```
@@ -47,17 +53,22 @@ example:
 ## compute
 * formula
 * max
-* fixed
+* fixed.integer.max
+* fixed.integer.min
+* fixed.demical.max
+* fixed.demical.min
 ### 例子:
 ```
-x: 'x-compute:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,2'
+x: 'x-compute:(1+(<quality.5>/2)) * <Example> * <strength> / 20,100,,,,-2'
 ```
 与
 ```
 x:
   type: compute
   max: 100
-  fixed: 2
+  fixed:
+    decimal:
+      min: 2
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
 效果相同
