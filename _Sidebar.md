@@ -12,6 +12,7 @@
     * [Point Data](https://github.com/Glom-c/RandomItem/wiki/Point-Data--en)
     * [MythicMobs Drop](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--en)
     * [JavaScript Section Tutorial](https://github.com/Glom-c/RandomItem/wiki/JavaScript-Section-Tutorial--en)
+    * [Code API](https://github.com/Glom-c/RandomItem/wiki/Code-API--en)
 ## Geting started - Chinese
 * [主页](https://github.com/Glom-c/RandomItem/wiki)
 * **基础**
@@ -25,6 +26,7 @@
     * [指向数据](https://github.com/Glom-c/RandomItem/wiki/Point-Data--cn)
     * [MythicMobs掉落物](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--cn)
     * [JS脚本教程](https://github.com/Glom-c/RandomItem/wiki/JavaScript-Section-Tutorial--cn)
+    * [Code API](https://github.com/Glom-c/RandomItem/wiki/Code-API--cn)
 ## Communication / 交流
 
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
