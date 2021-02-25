@@ -2,7 +2,7 @@
 ## Default Random section
 * **strings**
 * **number**
-* **compute**
+* **calculation**
 * **javascript**
 ## Section scope
 * **global random section**(the section which in GlobalSections/)
