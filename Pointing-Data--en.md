@@ -1,5 +1,5 @@
-# Point Data
-Note: This article takes the command /randomitem get [item ID] (Point data) as an example in the default configuration environment (/randomitem give [item ID] (Point data) is the same way)
+# Pointing Data
+Note: This article takes the command /randomitem get [item ID] (Pointing data) as an example in the default configuration environment (/randomitem give [item ID] (Pointing data) is the same way)
 ```
 quality:
   type: strings
@@ -71,30 +71,30 @@ x:
   max: 100
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
-## Without **Point Data**
+## Without **Pointing Data**
 
 When we only enter /randomitem get [item ID]
 
-**RandomItem** will ignores **Point Data** and assigns random values to random sections
+**RandomItem** will ignores **Pointing Data** and assigns random values to random sections
 
 For example: /randomitem get ExampleItem
 
-Because there is no given **Point Data**, **RandomItem** will handle it normally
+Because there is no given **Pointing Data**, **RandomItem** will handle it normally
 
 
-## With **Point Data**
+## With **Pointing Data**
 
-When we enter /random item get [item ID] (**Point Data**)
+When we enter /random item get [item ID] (**Pointing Data**)
 
 
-**RandomItem** processes the **Point Data** and assigns the specified value to the **random sections** with the **specified value**, and assigns the **random value** to the **random sections** without the **specified value**
+**RandomItem** processes the **Pointing Data** and assigns the specified value to the **random sections** with the **specified value**, and assigns the **random value** to the **random sections** without the **specified value**
 
 
 For example: /random item get exampleitem [quality: Legend, strength: 20]
 
 
-The **Point Data** [quality: Legend, strength: 20] can play the following roles:
-* The value that specifies the quality of a **string section** is its **substring section**
+The **Pointing Data** [quality: Legendary, strength: 20] can play the following roles:
+* The value that specifies the quality of a **string section** is its **substring section** **Legendary**
 * The value that specifies the strength of the **number section** is 20
 * There is no given value for the **number section** example, so a random value of 10-20 is attached to it
 * There is no given value to **calculation section** x, so calculate its formula and assign value
