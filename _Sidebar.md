@@ -9,7 +9,7 @@
       * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
 * **Let's go deeper♂**
     * [Declare Sections Simply](https://github.com/Glom-c/RandomItem/wiki/Declare-Sections-Simply--en)
-    * [Point Data](https://github.com/Glom-c/RandomItem/wiki/Point-Data--en)
+    * [Pointing Data](https://github.com/Glom-c/RandomItem/wiki/Pointing-Data--en)
     * [MythicMobs Drop](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--en)
     * [JavaScript Section Tutorial](https://github.com/Glom-c/RandomItem/wiki/JavaScript-Section-Tutorial--en)
     * [Code API](https://github.com/Glom-c/RandomItem/wiki/Code-API--en)
