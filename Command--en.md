@@ -1,11 +1,11 @@
 # Commands:
-* /randomitem get [ItemID] (Point Data)                           - get a item.
-* /randomitem give [PlayerName] [ItemID] (Point Data)             - give somebody a item.
+* /randomitem get [ItemID] (Amount Formula) (Chance Formula) (Is Same) (Point Data)                           - get a item.
+* /randomitem give [PlayerName] [ItemID] (Amount Formula) (Chance Formula) (Is Same) (Point Data)             - give somebody a item.
 * /randomitem list (page)                                         - show the RandomItem list.
 * /randomitem save [ItemID] [Path]                                - save the item that in your hand.
 * /randomitem drop [PlayerName] [ItemID] [WorldName] [x] [y] [z]  - drop item in somewhere.
 * /randomitem reload                                              - reload the plugin.
- (Note: 'randomitem' can be replaced by 'ri')
+ (Note: 'randomitem' can be replaced by 'ri' , Parameters must be entered in sequence)
 
  (Point Data)'s format: [Random Section ID:Value,Random Section ID:Value]
 
