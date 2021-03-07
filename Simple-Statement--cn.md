@@ -131,7 +131,7 @@ script:
 ```
 与
 ```
-prefix:
+前缀词:
   type: lore
   values:
     - '&7粗糙的 '
