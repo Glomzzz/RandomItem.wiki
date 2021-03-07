@@ -297,5 +297,6 @@ script2:
 ## How to call the JSON of a random section?
 
 Narmally,we can call it by "<id.json>"
+
 If u wanna call the substring's JSON of a strings section, enter this "<id.data-json>"
 
