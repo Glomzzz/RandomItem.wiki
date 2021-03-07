@@ -136,7 +136,7 @@ strength:
   bound: '20'
 ```
 
-## GlobalSections\Basic.yml
+## GlobalSections\Script.yml
 ```
 script:
   type: javascript
