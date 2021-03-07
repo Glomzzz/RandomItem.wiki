@@ -119,5 +119,24 @@ script:
      }
 ```
 
+## lore
+* value1
+* value2
+* value3
+* ...
+### For example:
+```
+prefix: 'prefix-lore:&7Rough ,&aFine ,&5Epic '
+```
+is same as
+```
+prefix:
+  type: lore
+  values:
+    - '&7Rough '
+    - '&aFine '
+    - '&5Epic '
+```
+
 ***
-Now, did u got it?
+Now, did u get it?
