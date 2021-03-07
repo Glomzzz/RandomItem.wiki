@@ -26,7 +26,9 @@ script:
      }
 ```
 What is "<quality.data-json>"?
+
 it's a **calling** of the **string section quality 's substring** after **random base on weights**
+
 it will return the **JSON of the substring**
 ```
    -> quality.data-json :
