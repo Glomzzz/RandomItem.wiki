@@ -10,19 +10,19 @@ script:
     var id = <quality.data-json>.id;
     switch(id){
      case "Rough":
-     return 0;
-     case "Normal":
      return 1;
-     case "Fine":
+     case "Normal":
      return 2;
-     case "Excellent":
+     case "Fine":
      return 3;
-     case "Epic":
+     case "Excellent":
      return 4;
-     case "Legendary":
+     case "Epic":
      return 5;
+     case "Legendary":
+     return 6;
      default:
-     return 114514;
+     return 0;
      }
 ```
 What is "<quality.data-json>"?
@@ -73,7 +73,7 @@ script1:
 ```
 (The same is true for custom objects)
 ### Other
-You can run other javascript sctions's script by calling it!
+You can run other javascript sctions's script by calling it! (<{js section's id}-script> -> <script1.script>)
 ```
 script1:
   type: javascript
@@ -293,4 +293,9 @@ script2:
     }
 
 ```
+**If you wanna see more about JSON, turn on the "debug" option in config.yml, please**
+## How to call the JSON of a random section?
+
+Narmally,we can call it by "<id.json>"
+If u wanna call the substring's JSON of a strings section, enter this "<id.data-json>"
 
