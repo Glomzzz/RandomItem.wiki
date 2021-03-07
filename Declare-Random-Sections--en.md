@@ -117,11 +117,11 @@ Its contents are as follows:
 ### For example:
 ```
 x:
-  type: calculation
-  max: 100
-  fixed
-    demical
-      min: 2
+  type: compute
+  max: 233
+  fixed:
+    decimal:
+      max: 2
   formula: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ```
 As shown in the codes, this random section stated a **compute section**
@@ -130,8 +130,8 @@ Its contents are as follows:
 * **type**: **compute**
 * **fixed.integer.max**: -1 (default)
 * **fixed.integer.min**: 0 (default)
-* **fixed.demical.max**: 0 (default)
-* **fixed.demical.min**: 2
+* **fixed.demical.max**: 2 (default)
+* **fixed.demical.min**: 0
 * **formula**: '(1+(<quality.5>/2)) * <Example> * <strength> / 20'
 ### **Analysis**
 * Calling this **compute section** returns the result of the calculation of its formula (support PAPI)
@@ -144,19 +144,19 @@ script:
     var id = "<quality.id>";
     switch(id){
      case "Rough":
-     return 0;
-     case "Normal":
      return 1;
-     case "Fine":
+     case "Normal":
      return 2;
-     case "Excellent":
+     case "Fine":
      return 3;
-     case "Epic":
+     case "Excellent":
      return 4;
-     case "Legendary":
+     case "Epic":
      return 5;
+     case "Legendary":
+     return 6;
      default:
-     return 114514;
+     return 0;
      }
 ```
 As shown in the codes, this random section stated a **javascript section**
@@ -170,3 +170,23 @@ Its contents are as follows:
 (if there is "function" in the script, you must write a main function and run it by yourself)
 
 (if there is no "function" in the script, you can write the script directly without writing the main function or run it.)
+## Lore
+### For example:
+```
+prefix:
+  type: lore
+  values:
+    - '&7Rough '
+    - '&aFine '
+    - '&5Epic '
+```
+As shown in the codes, this random section stated a **lore section**
+Its contents are as follows:
+* **ID**: prefix
+* **type**: **lore**
+* **values**:
+* * &7Rough 
+* * &aFine 
+* * &5Epic 
+### **Analysis**
+* Calling this **loresection** returns one of its values randomly
