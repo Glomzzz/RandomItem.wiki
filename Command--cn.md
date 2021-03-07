@@ -1,13 +1,13 @@
 # 指令列表
 
-* /randomitem get [物品ID] (指向数据)                                           - 获取一个物品.
-* /randomitem give [玩家名] [物品ID] (指向数据)                                  - 给某玩家一个物品.
+* /randomitem get [物品ID] (数量公式) (几率公式) (是否相同) (指向数据)             - 获取一个物品.
+* /randomitem give [玩家名] [物品ID] (数量公式) (几率公式) (是否相同) (指向数据)    - 给某玩家一个物品.
 * /randomitem list (页数)                                                      - 列出随机物品列表.
 * /randomitem save [物品ID] [文件路径]                                          - 存储你手上的物品.
 * /randomitem drop [玩家ID] [物品ID] [世界名] [x] [y] [z]                       - 掉落物品.
 * /randomitem reload                                                          - 重载插件.
 
-(注: randomitem可以缩写成ri)
+(注: randomitem可以缩写成ri ,  参数必须按顺序填!)
 
 []为必填项 , ()为可填项
 
