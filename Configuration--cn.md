@@ -1,9 +1,8 @@
 ## config.yml
 ```
-#don't change this!!!!!!!!!
-version: 210
 options:
   debug: false
+  check-version: true
 command:
   name: 'randomitem'
   aliases:
@@ -11,35 +10,55 @@ command:
   permission: 'randomitem.admin'
 
 ```
-## message.yml
+## lang\zh_CN.yml
 ```
 prefix: '&d[&9RandomItem&d] '
 item:
-  save: '{prefix}&e保存了 &b{item} &5&lX1&e!'
-  get: '{prefix}&e你得到了 &a{item} &5&lX{amount}&e!'
-no-permission: '{prefix}&c你没有权限做这个!'
-only-player: '{prefix}&c此命令只能玩家使用!'
+  save: '{0}&e保存了 &b{1} &5&lX1&e!'
+  get: '{0}&e你得到了 &a{1} &5&lX{2}&e!'
+  give: '{0}&e你给予了玩家 &6{1} &a{2} &5&lX{3}&e!'
+  drop: '{0}&e你让随机物品 &6{1} &5&lX{2} &e掉落在了世界 &a{3} &e: &b{4}&c,&b{5}&c,&b{6}'
+no-permission: '{0}&c你没有权限做这个!'
+only-player: '{0}&c此命令只能玩家使用!'
 valid:
-  x-y-z: '{prefix}&c请检查您的X Y Z 坐标 必须为数字!'
-  world: '{prefix}&c世界 &b{world} &c不存在!'
-  item: '{prefix}&c物品 &b{item} &c不存在!'
-  player: '{prefix}&c玩家 &b{player} &c不存在!'
-  save: '{prefix}&c保存物品 &b{item} &c失败!'
-  id: '{prefix}&cID &b{section-id} &c不存在! 已跳过!'
+  x-y-z: '{0}&c请检查您的X Y Z 坐标 必须为数字!'
+  number: '{0}&c你输入的页数必须是数字!'
+  world: '{0}&c世界 &b{1} &c不存在!'
+  item: '{0}&c物品 &b{1} &c不存在!'
+  player: '{0}&c玩家 &b{1} &c不存在!'
+  save: '{0}&c保存物品 &b{1} &c失败!'
+  id: '{0}&cID &b{1} &c不存在! 已跳过!'
+  network: '{0}连接服务器失败! 请检查您的网络!'
+  command: '{0}&c你是不是输错啦喵!~'
+list:
+  value-of-one-page: 10
+  up: '&d&l&m======================================='
+  format: '&a{1}. &b -> &6{2} &5- &b{3}'
+  page: '      &e{1}&5/&e{2}      '
+  left: '  &b<-'
+  right: '&b->  '
+  down: '&d&l&m======================================='
 reload:
-  default: '{prefix}&e插件已重载!'
-  config: '{prefix}&e配置文件 &d&lconfig.yml &e更新了,已自动加载!'
-  message: '{prefix}&e配置文件 &d&lmessage.yml &e更新了,已自动加载!'
-  items: '{prefix}&e配置文件夹 &d&lItems/ &e下的文件更新了,已自动加载! &7(这个只会在文件加入/删除时自动加载 其它情况下请自行重载!)'
-  global-sections: '{prefix}&e配置文件夹 &d&lGlobalSections/ &e下的文件更新了,已自动加载! &7(这个只会在文件加入/删除时自动加载 其它情况下请自行重载!)'
+  default: '{0}&e插件已重载!'
+  config: '{0}&e配置文件 &d&lconfig.yml &e更新了,已自动加载!'
+check-version:
+  legacy: '{0}&cRandomItem 有了新版本 &6 {1} &c, 请到&e https://www.spigotmc.org/resources/88226/ &c下载并使用最新版!'
+  latest: '{0}&a你的 RandomItem 是最新版了哦~'
 commands:
   - '&d&l&m================================================'
-  - '&b/randomitem get [物品ID] (指向数据)                       &3- &e获取一个&e物品&e.'
-  - '&b/randomitem give [玩家名] [物品ID] (指向数据)             &3- &e给某玩家&e一个物品&e.'
-  - '&b/randomitem save [物品ID] [文件路径]                     &3- &e存储你手上的&e物品&e.'
-  - '&b/randomitem drop [玩家ID] [物品ID] [世界名] [x] [y] [z]  &3- &e掉落物品&e.'
-  - '&b/randomitem reload                                     &3- &e重载插件&e.'
-  - '&d[]为必填项 , ()为可填项'
+  - '&b/randomitem get [物品ID] (数量公式) (几率公式) (是否相同) (指向数据)                       '
+  - ' &e获取一个随机物品&e.'
+  - '&b/randomitem give [玩家ID] [物品ID] (数量公式) (几率公式) (是否相同) (指向数据)             '
+  - ' &e给某玩家一个随机物品&e.'
+  - '&b/randomitem list (页数)                                  '
+  - ' &e列出随机物品列表.'
+  - '&b/randomitem save [物品ID] [文件路径]                     '
+  - ' &e存储你手上的物品&e.'
+  - '&b/randomitem drop [玩家ID] [物品ID] [数量公式] [几率公式] [是否相同] [世界名] [x] [y] [z]  '
+  - ' &e掉落随机物品. 公式支持PAPI 四则运算,几率0~1对应1%~100%,是否相同 即 是否生成相同的随机物品.'
+  - '&b/randomitem reload                                     '
+  - ' &e重载插件&e.'
+  - '&d[]为必填项 , ()为可填项  &c参数必须按顺序填!'
   - '&d(指向数据) 的 格式: &a[节点ID:值,节点ID:值…………]'
   - '&7字符串节点的值填子字符串节点的ID'
   - '&7且可以 以 &a[字符串节点ID:值;值;值]的形式 只让这三个值参加权重随机'
@@ -120,6 +139,31 @@ commands:
   #随机数字的最大值
   bound: '20'
 ```
+
+## GlobalSections\Script.yml
+```
+script:
+  type: javascript
+  script: |
+    var id = <品质.data-json>.id;
+    switch(id){
+     case "粗糙":
+     return 1;
+     case "普通":
+     return 2;
+     case "良好":
+     return 3;
+     case "优秀":
+     return 4;
+     case "史诗":
+     return 5;
+     case "传说":
+     return 6;
+     default:
+     return 0;
+     }
+```
+
 ## Items/ExampleItem.yml
 ```
 #物品ID
@@ -139,20 +183,28 @@ ExampleItem:
     - ''
     - '&7村里最好的剑...'
     - ''
+    - '&e品质等级: &b<script>'
+    - ''
     - '&e强度: &b<强度>'
+  #0 = false , 非0 = true
+  unbreakable: <品质.5>
+  item-flags:
+    - 'HIDE_ATTRIBUTES'
   #物品NBT节点 支持值调用节点
   #例子:
   #nbt-keys:
   #  RPG_SYSTEM_ATTRIBUTE_Physical_Damage_Value: '<强度>*10'
-  nbt-keys:
-    Unbreakable: 1
-    HideFlags: 6
+  nbt-keys: { }
   #物品附魔节点 支持值调用节点
   #例子:
   #enchantments:
   #  SWEEPING_EDGE: '<Example>'
   enchantments:
     SWEEPING_EDGE: <品质.5>
+  used-global-sections:
+    - '品质'
+    - '强度'
+    - 'script'
   #个体节点声明处
   randoms:
     #节点ID
@@ -160,14 +212,16 @@ ExampleItem:
       #节点类型
       type: number
       #随机数字的最小值
-      start: '10'
+      start: '10 * <script>'
       #随机数字的最大值
-      bound: '20'
+      bound: '20 * <script>'
     x:
       type: compute
       #最大值
-      max: 100
+      max: 233
       #约到几位小数 (没有此节点就默认为整数(0) 但还是会保留1位)
-      fixed: 2
+      fixed:
+        decimal:
+          max: 2
       formula: '(1+(<品质.5>/2)) * <Example> * <强度> / 20'
 ```
