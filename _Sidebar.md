@@ -8,10 +8,13 @@
       * [Declare Random Sections](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--en)
       * [Call Random Sections](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--en)
 * **Let's go deeper♂**
-    * [Simple Statement](https://github.com/Glom-c/RandomItem/wiki/Simple-Statement--en)
+    * **Simpler**
+      * [Simple Statement](https://github.com/Glom-c/RandomItem/wiki/Simple-Statement--en)
+      * [Temporary Statement](https://github.com/Glom-c/RandomItem/wiki/Temporary-Statement--en)
     * [Pointing Data](https://github.com/Glom-c/RandomItem/wiki/Pointing-Data--en)
-    * [MythicMobs Drop](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--en)
     * [JavaScript Section Tutorial](https://github.com/Glom-c/RandomItem/wiki/JavaScript-Section-Tutorial--en)
+* **Addition**
+    * [MythicMobs Drop](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--en)
     * [Code API](https://github.com/Glom-c/RandomItem/wiki/Code-API--en)
 ## Geting started - Chinese
 * [主页](https://github.com/Glom-c/RandomItem/wiki)
@@ -22,10 +25,13 @@
       * [声明随机节点](https://github.com/Glom-c/RandomItem/wiki/Declare-Random-Sections--cn)
       * [调用随机节点](https://github.com/Glom-c/RandomItem/wiki/Call-Random-Sections--cn)
 * **让我们深入一些♂**
-    * [简便声明](https://github.com/Glom-c/RandomItem/wiki/Simple-Statement--cn)
+    * **简之道**
+      * [简便声明](https://github.com/Glom-c/RandomItem/wiki/Simple-Statement--cn)
+      * [即时声明](https://github.com/Glom-c/RandomItem/wiki/Temporary-Statement--cn)
     * [指向数据](https://github.com/Glom-c/RandomItem/wiki/Point-Data--cn)
-    * [MythicMobs掉落物](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--cn)
     * [JS脚本教程](https://github.com/Glom-c/RandomItem/wiki/JavaScript-Section-Tutorial--cn)
+* **附加**
+    * [MythicMobs掉落物](https://github.com/Glom-c/RandomItem/wiki/MythicMobs-Drop--cn)
     * [Code API](https://github.com/Glom-c/RandomItem/wiki/Code-API--cn)
 ## Communication / 交流
 
