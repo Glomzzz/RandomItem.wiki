@@ -3,7 +3,7 @@
 It's very easy!
 ```
 lores:
-#Declare in text!
+#It's the Simple Statement in text!
 - 'Example: <example-lore:1,2,3>'
 #You can call it after declare it temporarily.
 - '<example>'
